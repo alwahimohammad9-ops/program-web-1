@@ -1,0 +1,9 @@
+/app/config/database.php
+/app/core/database.php
+/app/public/uploads/
+/app/backup_finance_*/
+/app/public/index_backup.php
+/app/public/create_admin.php
+/app/views/dashboard-lama
+/EDUMANAGE_PROJECT.zip
+/project-employe.code-workspace
